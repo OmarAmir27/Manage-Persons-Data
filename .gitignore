@@ -1,0 +1,49 @@
+# Ignore build artifacts and temporary files for C++ project
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Object files and libraries
+*.o
+*.obj
+*.lib
+*.a
+*.lo
+
+# Debug files
+*.dSYM/
+*.pdb
+
+# Visual Studio files and folders
+.vs/
+*.vcxproj*
+*.sln
+
+# CodeBlocks files
+*.cbp
+
+# Qt Creator files
+*.pro.user
+
+# Backup and temporary files
+*~
+*.tmp
+*.log
+
+# OneDrive and system-specific
+Thumbs.db
+.DS_Store
+
+# Coverity
+.cov
+
+# CMake build directories
+build/
+
+# JetBrains IDE
+.idea/
+
+# Other
+*.swp
